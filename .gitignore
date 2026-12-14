@@ -1,0 +1,30 @@
+# Data (gérées par DVC)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Ne PAS ignorer les pointeurs DVC
+!*.dvc
+!data/**/.dvc
+!data/**/.gitignore
+
+# DVC
+.dvc/tmp/
+
+# Modèles (gérés par MLflow / DVC)
+models/*.pkl
+models/*.onnx
+
+# MLflow (ajout : absent de l'énoncé)
+mlruns/
+mlflow.db
+
+# Environnements
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
