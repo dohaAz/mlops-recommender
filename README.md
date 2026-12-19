@@ -30,7 +30,7 @@ mlops-recommender/
 
 ## Installation
 ```bash
-git clone https://github.com/dohaAz/mlops-recommender.git
+git clone https://github.com/dohaA/mlops-recommender.git
 cd mlops-recommender
 python3 -m venv venv
 source venv/bin/activate        # Windows : venv\Scripts\activate

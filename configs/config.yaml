@@ -11,8 +11,14 @@ model:
   n_epochs: 20
   lr_all: 0.005
   reg_all: 0.02
+  top_k: 10
+  relevance_threshold: 4
 
 serving:
   host: "0.0.0.0"
   port: 8000
   threshold: 0.5
+
+mlflow:
+  tracking_uri: sqlite:///mlflow.db
+  experiment_name: mlops-recommender

@@ -1,13 +1,7 @@
 # Data (gérées par DVC)
-data/raw/*
-!data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
 
 # Ne PAS ignorer les pointeurs DVC
 !*.dvc
-!data/**/.dvc
-!data/**/.gitignore
 
 # DVC
 .dvc/tmp/
@@ -27,4 +21,9 @@ __pycache__/
 *.pyc
 
 # Jupyter
-.ipynb_checkpoints/
+.ipynb_checkpoints/data/**
+data/**
+!data/**/
+!data/**/*.dvc
+!data/**/.gitignore
+!data/**/.gitkeep
